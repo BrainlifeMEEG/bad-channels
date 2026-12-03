@@ -1,9 +1,9 @@
 {
-    "fif": "/network/lustre/iss01/home/aurore.bussalb/Repositories/data_test_BL/rest1-raw.fif",
-    "calibration": "/network/lustre/iss01/home/aurore.bussalb/Repositories/data_test_BL/sss_cal.dat",
+    "fif": "/path/to/sub-01_task-example_raw.fif",
+    "calibration": "/path/to/sss_cal.dat",
     "crosstalk": null,
     "headshape": null,
-    "channels": "/network/lustre/iss01/home/aurore.bussalb/Repositories/app-bad-channels/channels.tsv",
+    "channels": "/path/to/channels.tsv",
     "destination": null,
     "param_origin": "auto",
     "param_return_scores": true,
